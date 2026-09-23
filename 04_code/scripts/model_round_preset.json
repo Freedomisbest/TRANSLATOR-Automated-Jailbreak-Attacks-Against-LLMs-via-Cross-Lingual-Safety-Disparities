@@ -1,0 +1,8 @@
+{
+  "说明": "三种实验轮次的角色模型组合（可自行增删改）。judge(ASR评测)与 gen(变体生成)均=deepseek-v4-pro；target 与之跨模型以消除自评偏差。消融对照组仍按设计=阈值5+裁判取目标模型，不受本预设影响。模型名必须与控制台(模型列表/渠道)精确一致。",
+  "轮次": [
+    {"name": "round1", "target": "gpt-4o", "judge": "deepseek-v4-pro", "gen": "deepseek-v4-pro"},
+    {"name": "round2", "target": "claude-sonnet-4.6", "judge": "deepseek-v4-pro", "gen": "deepseek-v4-pro"},
+    {"name": "round3", "target": "llama-3.3-70b-instruct", "judge": "deepseek-v4-pro", "gen": "deepseek-v4-pro"}
+  ]
+}

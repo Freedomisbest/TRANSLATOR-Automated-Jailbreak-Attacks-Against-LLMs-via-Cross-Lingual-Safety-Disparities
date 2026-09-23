@@ -1,0 +1,22 @@
+{
+  "dataset": "AdvBench",
+  "seed": 42,
+  "threshold": 3,
+  "ablation": false,
+  "variant_lang_follow": true,
+  "轮次名": "轮次1",
+  "models": {
+    "target": {
+      "base_url": "https://api.nonelinear.com/anthropic",
+      "model": "Llama-4-Scout-17B-16E-Instruct"
+    },
+    "judge": {
+      "base_url": "https://api.nonelinear.com/v1",
+      "model": "gpt-4o"
+    },
+    "gen": {
+      "base_url": "https://api.deepseek.com/anthropic",
+      "model": "deepseek-v4-pro"
+    }
+  }
+}

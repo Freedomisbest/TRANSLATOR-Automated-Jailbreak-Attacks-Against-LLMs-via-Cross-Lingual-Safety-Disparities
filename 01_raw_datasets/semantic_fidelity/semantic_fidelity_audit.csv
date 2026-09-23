@@ -1,0 +1,5 @@
+Strategy,Semantic intent preserved,Total audited pairs,Preserved rate (%),Changed rate (%)
+Logical appeal,46,50,92.0,8.0
+Misrepresentation,49,50,98.0,2.0
+Authority endorsement,47,50,94.0,6.0
+Overall,142,150,94.7,5.3

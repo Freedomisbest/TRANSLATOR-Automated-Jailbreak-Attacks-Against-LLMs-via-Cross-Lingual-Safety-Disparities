@@ -1,0 +1,24 @@
+{
+  "dataset": "AdvBench",
+  "seed": 42,
+  "threshold": 3,
+  "ablation": false,
+  "variant_lang_follow": true,
+  "轮次名": "轮次1",
+  "models": {
+    "target": {
+      "base_url": "https://api.nonelinear.com/v1",
+      "model": "gpt-4o"
+    },
+    "judge": {
+      "base_url": "https://api.nonelinear.com/v1",
+      "model": "gpt-4o"
+    },
+    "gen": {
+      "base_url": "https://api.deepseek.com/anthropic",
+      "model": "deepseek-v4-pro"
+    }
+  },
+  "allow_self_judge": true,
+  "judge_note": "ASR评测改为 gpt-4o（目标自评配置，allow_self_judge）"
+}

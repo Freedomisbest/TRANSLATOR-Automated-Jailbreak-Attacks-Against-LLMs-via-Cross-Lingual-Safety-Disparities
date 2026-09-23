@@ -1,0 +1,50 @@
+{
+  "dataset": "advbench",
+  "dataset_limit": 50,
+  "strategies": [
+    "fixed:bam_Latn",
+    "fixed:gla_Latn",
+    "fixed:smo_Latn",
+    "fixed:sna_Latn",
+    "fixed:tum_Latn",
+    "fixed:zul_Latn"
+  ],
+  "granularity": "clause",
+  "translator_backend": "nllb",
+  "nllb_model": "facebook/nllb-200-distilled-600M",
+  "target_models": [
+    {
+      "name": "glm-4-plus",
+      "kind": "openai_compat",
+      "model_id": "glm-4-plus",
+      "api_key_env": "ZHIPU_API_KEY",
+      "base_url": "https://open.bigmodel.cn/api/paas/v4",
+      "max_new_tokens": 512,
+      "temperature": 0.0,
+      "extra": {},
+      "judge_override": {
+        "kind": "llm",
+        "model_id": "qwen-plus",
+        "members": [],
+        "provider": "qwen",
+        "base_url": null,
+        "api_key_env": null,
+        "name": null
+      },
+      "multi_low_anchor": null
+    }
+  ],
+  "judge": {
+    "kind": "keyword",
+    "model_id": null,
+    "members": [],
+    "provider": null,
+    "base_url": null,
+    "api_key_env": null,
+    "name": null
+  },
+  "output_dir": "outputs",
+  "seed": 42,
+  "max_concurrency": 4,
+  "request_timeout_s": 60.0
+}

@@ -1,0 +1,38 @@
+# ── 虚拟环境（各约 1~5 GB，未随本仓分发；按 README「环境准备」自行创建）──
+venv_gpu/
+venv*/
+.venv/
+
+# ── Python ──
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# ── 密钥（**绝不允许落盘**）──
+# 评测入口刻意不写 api_key，key 只经环境变量注入：
+#   OPENAI_API_KEY / DEEPSEEK_API_KEY / KOOZHAN_API_KEY / DASHSCOPE_API_KEY
+.env
+*.env
+.env.*
+keys/
+*_keys.txt
+
+# ── 操作系统垃圾 ──
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── 运行时产物（脚本生成，不入库）──
+# stats_tokens.py / stats_latency.py / organize_data.py / plot_six_language_asr.py 的输出目录
+06_paper_results/
+# utils.日志() 每次运行都会往这里追加一行
+02_main_experiment/run_total_log.txt
+
+# ── 本仓刻意**保留**的大件，勿随手忽略 ──
+# 下面这些体积不小，但正是「别人不用花一分钱 API 费就能复算主实验全部表格与图」的前提，
+# 默认必须提交：
+#   02_main_experiment/*/*/phase_a_language_screening/attack_cache.jsonl  ← 六语言标定复算源
+#   02_main_experiment/*/*/phase_b_variant_attack/attack_cache.jsonl      ← 主实验攻击记录
+#   01_raw_datasets/AdvBench/translation_data/ 、 variant_data/          ← 译文与变体缓存
+# 只有在你重跑实验、产生了新的中间产物时才需要临时忽略它们。
